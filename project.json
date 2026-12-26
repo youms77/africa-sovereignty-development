@@ -1,0 +1,42 @@
+{
+  "id": "africa-sovereignty-development",
+  "type": "academic",
+  "title": {
+    "fr": "Souveraineté et développement en Afrique",
+    "en": "Sovereignty and development in Africa"
+  },
+  "summary": {
+    "fr": "L'association entre souveraineté et PIB par habitant est positive, mais trop imprécise pour être établie.",
+    "en": "The association between sovereignty and GDP per capita is positive, but too imprecise to be established."
+  },
+  "description": {
+    "fr": [
+      "Cette étude mesure la souveraineté de 49 pays africains, de 1990 à 2022, par un indice de douze indicateurs qui combine autonomie et capacité de l'État. Elle teste son association avec le PIB par habitant dans un panel dynamique à effets fixes corrigé de son biais, après imputation multiple des valeurs manquantes.",
+      "Un indice plus élevé de 10 % est associé à un PIB par habitant plus élevé de 7,0 % à long terme, avec un intervalle allant de -6,2 % à 45,7 %. Pour l'autonomie seule, l'estimation est de 1,1 % (de -6,3 % à 12,5 %). Le signe positif se maintient dans la plupart des 49 variantes, mais les deux hypothèses restent indécises."
+    ],
+    "en": [
+      "This study measures the sovereignty of 49 African countries from 1990 to 2022 with an index of twelve indicators that combines autonomy and state capacity. It tests the association of this index with GDP per capita in a dynamic panel with fixed effects corrected for bias, after multiple imputation of the missing values.",
+      "An index 10% higher goes with a GDP per capita 7.0% higher in the long run, with an interval from -6.2% to 45.7%. For autonomy alone, the estimate is 1.1% (from -6.3% to 12.5%). The positive sign holds in most of the 49 variants, but both hypotheses remain undecided."
+    ]
+  },
+  "methods": ["Dynamic panel", "Composite index", "Multiple imputation"],
+  "tools": ["R", "LaTeX"],
+  "date": "2026",
+  "authors": ["YOUMBI BILLONG Joël"],
+  "role": {
+    "fr": "Travail remanié par l'auteur.",
+    "en": "Work revised by the author."
+  },
+  "languages": {
+    "report": ["fr", "en"],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/africa-sovereignty-development",
+    "demo": null,
+    "report_fr": "https://github.com/youms77/africa-sovereignty-development/blob/main/Rapport_final_FR.pdf",
+    "report_en": "https://github.com/youms77/africa-sovereignty-development/blob/main/Final_report_EN.pdf"
+  },
+  "cover": null,
+  "status": "finished"
+}
